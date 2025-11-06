@@ -17,7 +17,6 @@ export const initMongoConnection = async () => {
     console.log('Mongo connection successfully established!');
   } catch (error) {
     console.error('Error connecting to MongoDB:', error);
-    // Hata durumunda işlemi durdurmak isteyebilirsiniz
-    // process.exit(1);
+    process.exit(1);
   }
 };
